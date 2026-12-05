@@ -1,0 +1,14 @@
+timestamp,video_id,filename,language,model_size,video_duration_sec,processing_time_sec,realtime_factor_R,segment_count,status
+2026-11-15T18:25:43,DV_F3ED3868,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,base,2193.5,440.688,0.201,530,SUCCESS
+2026-11-20T10:14:30,DV_DF325C21,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,base,2193.5,347.758,0.159,530,SUCCESS
+2026-12-04T14:55:06,DV_C6AE553D,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,hi,base,2193.5,822.629,0.375,440,SUCCESS
+2026-12-04T14:58:05,DV_83D5FBEC,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,small,2193.5,663.387,0.302,387,SUCCESS
+2026-12-04T15:17:05,DV_1238FEBA,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,base,2193.5,384.423,0.175,530,SUCCESS
+2026-12-04T15:23:59,DV_3C3BC145,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,base,2193.5,143.867,0.066,530,SUCCESS
+2026-12-04T16:45:26,DV_730D45B9,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,small,2193.5,283.134,0.129,488,SUCCESS
+2026-12-04T17:01:02,DV_EBB8167D,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,small,2193.5,225.767,0.103,465,SUCCESS
+2026-12-05T11:34:00,DV_2C3502C9,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,small,2193.5,229.058,0.104,465,SUCCESS
+2026-12-05T12:04:10,DV_68A3C7ED,DV_1238FEBA.mp4,en,base,2193.5,85.269,0.039,518,SUCCESS
+2026-12-05T12:04:34,DV_4791667A,dv_test_clip.mp4,en,base,20.02,4.488,0.224,4,SUCCESS
+2026-12-05T12:13:03,DV_78F7D509,the-drbinocs-show--fun-learning-videos-for-kids--by-peekaboo-kids---best-learning-videos-for-kids.mp4,en,base,2193.5,99.316,0.045,518,SUCCESS
+2026-12-05T12:16:15,DV_9DDA7443,DV_1238FEBA.mp4,en,base,2193.5,97.117,0.044,518,SUCCESS
